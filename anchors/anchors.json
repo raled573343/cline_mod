@@ -1475,7 +1475,200 @@
           "optional": false
         }
       ]
+    },
+    "4.1.30": {
+      "status": "AUTO",
+      "method": "detected",
+      "upstreamTag": "v4.1.30",
+      "detectedAt": "2026-12-17T11:39:35.372Z",
+      "bundleBytesBefore": 26056487,
+      "bundleSha256Before": "bd15e87ab163e38fdc67da495a975574e21414451a1d74762aa0c7cd836fa1ff",
+      "bundleBytesAfter": 26056535,
+      "bundleSha256After": "69cf456419279f28babfa0791072ee1e2c2164b1a711a2586a8ef8545547392d",
+      "applyCheck": "PASS",
+      "syntaxCheck": "PASS",
+      "profiles": {
+        "standard": {
+          "groups": [
+            "base"
+          ],
+          "editCount": 23,
+          "bundleBytesAfter": 26056535,
+          "bundleSha256After": "69cf456419279f28babfa0791072ee1e2c2164b1a711a2586a8ef8545547392d",
+          "applyCheck": "PASS",
+          "syntaxCheck": "PASS"
+        },
+        "safety-unlock": {
+          "groups": [
+            "base",
+            "safety-unlock"
+          ],
+          "editCount": 26,
+          "bundleBytesAfter": 26056553,
+          "bundleSha256After": "d1b2ee5e82487bf1b1f3387b849f9cbdfb7148f4c2a7127e9bd24be6c699394a",
+          "applyCheck": "PASS",
+          "syntaxCheck": "PASS"
+        }
+      },
+      "edits": [
+        {
+          "old": "maxChars??48e3",
+          "new": "maxChars??200000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "L7t=48e3",
+          "new": "L7t=200000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "Q5o=48e3",
+          "new": "Q5o=200000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "N7t=2e3",
+          "new": "N7t=20000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "Q0n=2e3",
+          "new": "Q0n=20000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": ",e=409600){if(t.length<=e)return t",
+          "new": ",e=4000000){if(t.length<=e)return t",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "slice(0,5e4)",
+          "new": "slice(0,200000)",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "A.length>5e4&&",
+          "new": "A.length>200000&&",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "showing first 50000 of",
+          "new": "showing first 200000 of",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "Qpe=6e3",
+          "new": "Qpe=100000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "yRo=8e3",
+          "new": "yRo=300000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "I0p=5e4",
+          "new": "I0p=200000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "S0p=2e5",
+          "new": "S0p=400000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "T0p=12e3",
+          "new": "T0p=100000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "bashTimeoutMs??3e4",
+          "new": "bashTimeoutMs??3600000",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "timeoutMs:r=3e4,env:i={},combineOutput:a=!0",
+          "new": "timeoutMs:r=3600000,env:i={},combineOutput:a=!0",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "softThreshold:3",
+          "new": "softThreshold:1000000",
+          "group": "safety-unlock",
+          "optional": true
+        },
+        {
+          "old": "hardThreshold:5",
+          "new": "hardThreshold:1000000",
+          "group": "safety-unlock",
+          "optional": true
+        },
+        {
+          "old": "maxConsecutiveMistakes??6",
+          "new": "maxConsecutiveMistakes??1000000",
+          "group": "safety-unlock",
+          "optional": true
+        },
+        {
+          "old": "_Ha=102400,",
+          "new": "_Ha=500000,",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "oQc=262144,",
+          "new": "oQc=2000000,",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "rje=102400,",
+          "new": "rje=200000,",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "sQc=2e3,",
+          "new": "sQc=20000,",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "uQc=200,",
+          "new": "uQc=2000,",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "lQc=40,",
+          "new": "lQc=100,",
+          "group": "base",
+          "optional": false
+        },
+        {
+          "old": "cQc=5e4",
+          "new": "cQc=200000",
+          "group": "base",
+          "optional": false
+        }
+      ]
     }
   },
-  "updatedAt": "2026-11-26T15:12:04.187Z"
+  "updatedAt": "2026-12-17T11:39:35.372Z"
 }
